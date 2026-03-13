@@ -111,6 +111,3 @@ and demonstrate how curated transaction data is used for monthly financial monit
 > supporting deeper inspection and month-over-month comparison.
 
 ---
-## 🛡️ License
-
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
