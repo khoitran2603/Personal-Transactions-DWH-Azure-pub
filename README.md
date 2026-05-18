@@ -109,5 +109,5 @@ and demonstrate how curated transaction data is used for monthly financial monit
 
 > Transaction-level breakdown with category and time-based analysis,
 > supporting deeper inspection and month-over-month comparison.
-
+>
 ---
